@@ -27,6 +27,21 @@ const PROJECTS = [
     github: "https://github.com/Philip-Cyber28/FleetManagementBuild",
   },
   {
+    title: "Enterprise Network HomeLab",
+    description:
+      "Virtualized enterprise IT infrastructure with pfSense firewall, Active Directory domain services, and multi-VLAN network segmentation demonstrating production-ready IT and security skills.",
+    tech: [
+      "pfSense",
+      "Windows Server 2022",
+      "Active Directory",
+      "Virtual box",
+      "IIS",
+      "DNS/DHCP",
+    ],
+    demo: "",
+    github: "https://github.com/Philip-Cyber28/enterprise-network-simulation",
+  },
+  {
     title: "Accentrex Inquiry",
     description:
       "A React app with Excel & Google Apps Script backend for handling inquiries.",

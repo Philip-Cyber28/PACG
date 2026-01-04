@@ -5,6 +5,7 @@ import Projects from "./pages/Projects";
 import Skills from "./pages/Skills";
 import Contacts from "./pages/Contacts";
 import About from "./pages/About";
+import { Analytics } from "@vercel/analytics/react";
 
 const App = () => {
   useEffect(() => {
@@ -53,6 +54,7 @@ const App = () => {
       >
         <Contacts />
       </section>
+      <Analytics />
     </>
   );
 };
